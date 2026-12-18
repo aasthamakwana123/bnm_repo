@@ -1,0 +1,35 @@
+
+name: bnm_repo
+description: "A new Flutter project."
+
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.14.3
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  material_ui: ^1.1.0
+  cupertino_icons: ^1.0.8
+  supabase_flutter: ^2.18.5
+  flutter_dotenv: ^6.0.2
+  google_sign_in: ^7.2.0
+  http: ^1.7.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - .env
+    - assets/shoe_img1.jpg
+    - assets/shoe_img2.jpg
